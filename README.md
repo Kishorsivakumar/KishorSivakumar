@@ -28,6 +28,6 @@
 
 ### 🚀 Let's Connect
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-blue?style=flat&logo=linkedin)]([https://www.linkedin.com/in/kishor-sivakumar-b4a82025b]
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-blue?style=flat&logo=linkedin)](https://www.linkedin.com/in/kishor-sivakumar-b4a82025b?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app)
 [![Mail](https://img.shields.io/badge/Gmail-D14836?style=flat&logo=gmail&logoColor=white)](mailto:kishorsiva7777@gmail.com)
 
