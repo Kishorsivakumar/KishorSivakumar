@@ -82,19 +82,16 @@
 * Data Visualization
 * Power BI
 * Microsoft Excel
-
 ---
-
-### 📈 GitHub Stats
+### 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Kishorsivakumar&show_icons=true&theme=tokyonight" alt="GitHub Stats"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=Kishorsivakumar&show_icons=true&theme=tokyonight&hide_border=true" alt="Kishorsivakumar's GitHub Stats" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Kishorsivakumar&theme=tokyonight" alt="GitHub Streak"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Kishorsivakumar&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
 </p>
-
 ---
 
 ### 🧩 Currently Learning
