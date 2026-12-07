@@ -12,7 +12,7 @@
 
 ### 👨‍💻 About Me
 
-* 🎓 Final-year **B.Tech Artificial Intelligence & Data Science** student
+* 🎓 Graduate in **B.Tech Artificial Intelligence & Data Science** 
 * 🤖 Passionate about **Machine Learning, Deep Learning, NLP, Generative AI & Agentic AI**
 * 🧠 Currently strengthening my knowledge in **Machine Learning Algorithms, Deep Learning, NLP and LLM Applications**
 * 🔎 Interested in building intelligent systems using **RAG, LangChain, LangGraph and LLMs**
